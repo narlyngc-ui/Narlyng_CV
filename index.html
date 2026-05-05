@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Resume - Narlyng Vidal Camilo</title>
+
+<style>
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f8f6f0;
+    margin: 0;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 40px auto;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    overflow: hidden;
+}
+
+header {
+    background: linear-gradient(135deg, #f7e8a4, #f2d36b);
+    padding: 25px 30px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.profile-pic {
+    width: 110px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+.header-text {
+    flex: 1;
+    text-align: center;
+}
+
+.header-text h1 {
+    margin: 0;
+    font-size: 30px;
+    color: #333;
+}
+
+.header-text p {
+    margin-top: 8px;
+    font-size: 14px;
+    color: #444;
+}
+
+.content {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 25px;
+    padding: 30px;
+}
+
+.section h2 {
+    font-size: 18px;
+    border-left: 5px solid #f2d36b;
+    padding-left: 10px;
+    color: #444;
+}
+
+.card {
+    background: #fffdf7;
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+.skills span {
+    display: inline-block;
+    background: #f2d36b;
+    padding: 5px 10px;
+    border-radius: 20px;
+    margin: 5px 5px 0 0;
+    font-size: 12px;
+}
+
+.sidebar .card {
+    margin-bottom: 20px;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #faf7eb;
+    font-size: 12px;
+    color: #777;
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .content {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+    <!-- AQUÍ VA TU FOTO -->
+    <img src="nani.jpg" alt="Profile Photo" class="profile-pic">
+
+    <div class="header-text">
+        <h1>Narlyng Vidal Camilo</h1>
+        <p>📞 3218140757 | ✉️ narvica2001@gmail.com | 📍 Cali, Colombia</p>
+    </div>
+</header>
+
+<div class="content">
+
+<div class="main">
+
+    <div class="section">
+        <h2>Profile</h2>
+        <div class="card">
+            <p>
+                I have experience in high-volume customer service and event logistics.
+                I stand out for my assertive communication skills, adaptability, and problem-solving abilities.
+                I am focused on contributing value in commercial, administrative, or service areas,
+                always ensuring an excellent customer experience.
+            </p>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Work Experience</h2>
+        <div class="card">
+            <ul>
+                <li>
+                    <strong>Sales Advisor | Falabella Stores</strong><br>
+                    Provided personalized customer service, ensuring high satisfaction levels.
+                    Managed inventory and product displays strategically to optimize stock.
+                    Promoted cross-selling and customer loyalty.
+                </li>
+
+                <li>
+                    <strong>Logistic Operator – Room Assistant | Cali Festival (2024)</strong><br>
+                    Coordinated attendee flow and internal event logistics.
+                    Supported the management of room protocols and VIP guest services.
+                </li>
+
+                <li>
+                    <strong>Childcare & Home Management (Independent) | 2022 – 2024</strong><br>
+                    Responsible for the well-being and safety of children.
+                    Organized schedules and household tasks efficiently.
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Education</h2>
+        <div class="card">
+            <ul>
+                <li>Digital Marketing | Institute of Technology BDG | 2024</li>
+                <li>Technical Degree in Theater Studies | Instituto Popular en Cultura | 2021 – 2022</li>
+                <li>High School Diploma | Colegio Antonio José Camacho</li>
+            </ul>
+        </div>
+    </div>
+
+</div>
+
+<div class="sidebar">
+
+    <div class="section">
+        <h2>Skills</h2>
+        <div class="card skills">
+            <span>English (Basic)</span>
+            <span>Assertive Communication</span>
+            <span>Teamwork</span>
+            <span>Empathy</span>
+            <span>Adaptability</span>
+            <span>Digital Marketing</span>
+            <span>Retail Sales</span>
+            <span>Logistics</span>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>References</h2>
+        <div class="card">
+            <p>
+                <strong>Diana Marcela Camilo L.</strong><br>
+                Machine Sewing Assistant<br>
+                📞 3128913148
+            </p>
+
+            <p>
+                <strong>Isabela García León</strong><br>
+                Customer Service<br>
+                📞 3168106920
+            </p>
+        </div>
+    </div>
+
+</div>
+
+</div>
+
+<footer>
+    © 2026 - Narlyng Vidal Camilo. All rights reserved.
+</footer>
+
+</div>
+
+</body>
+</html>
